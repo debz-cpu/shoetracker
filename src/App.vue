@@ -1,14 +1,9 @@
 <script setup>
 import { RouterView } from 'vue-router'
+import AppHeader from './components/AppHeader.vue'
 </script>
 
 <template>
-  <nav>
-    <RouterLink to="/">home</RouterLink>
-    <RouterLink to="/product">Product First</RouterLink>
-    <RouterLink to="/location">Location First</RouterLink>
-    <RouterLink to="/orders">order list</RouterLink>
-  </nav>
-
+  <AppHeader />
   <RouterView />
 </template>
